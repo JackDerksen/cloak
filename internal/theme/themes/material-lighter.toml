@@ -1,0 +1,31 @@
+# Material Lighter (https://github.com/marko-cerovac/material.nvim)
+name = "Material Lighter"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#546E7A", "#E53935", "#91B859", "#F6A434", "#6182B8", "#7C4DFF", "#39ADB5", "#90A4AE",
+    "#CFD8DC", "#E53935", "#91B859", "#F6A434", "#6182B8", "#7C4DFF", "#39ADB5", "#E7E7E8",
+]
+
+[palette]
+recessed = "#EEEEEE"
+background = "#FAFAFA"
+dark_gray = "#E7E7E8"
+mid_gray = "#CFD8DC"
+light_gray = "#90A4AE" # comments
+foreground = "#546E7A"
+
+red = "#E53935"
+green = "#91B859"
+yellow = "#F6A434"
+blue = "#39ADB5"       # cyan: viis blue is cyan-toned
+purple = "#7C4DFF"
+orange = "#F76D47"
+
+light_red = "#FF5370"  # pink
+light_blue = "#6182B8" # blue
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Material Lighter"

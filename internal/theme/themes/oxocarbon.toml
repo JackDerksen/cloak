@@ -1,0 +1,30 @@
+# Oxocarbon (https://github.com/nyoom-engineering/oxocarbon.nvim)
+name = "Oxocarbon"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#262626", "#EE5396", "#42BE65", "#FFE97B", "#33B1FF", "#FF7EB6", "#3DDBD9", "#DDE1E6",
+    "#525252", "#EE5396", "#42BE65", "#FFE97B", "#33B1FF", "#FF7EB6", "#3DDBD9", "#FFFFFF",
+]
+
+[palette]
+background = "#161616"   # base00
+dark_gray = "#262626"    # base01
+mid_gray = "#393939"     # base02
+light_gray = "#6F6F6F"   # IBM gray 60: base03 is too dim for secondary text
+foreground = "#F2F4F8"   # base05
+
+red = "#EE5396"          # base10
+green = "#42BE65"        # base13
+yellow = "#FFE97B"       # terminal yellow
+blue = "#33B1FF"         # base11
+purple = "#BE95FF"       # base14
+orange = "#FF7EB6"       # base12: Oxocarbon has no orange
+
+light_blue = "#3DDBD9"   # base08
+light_purple = "#78A9FF" # base09
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Oxocarbon"

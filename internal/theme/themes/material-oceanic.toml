@@ -1,0 +1,31 @@
+# Material Oceanic (https://github.com/marko-cerovac/material.nvim)
+name = "Material Oceanic"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#425B67", "#F07178", "#C3E88D", "#FFCB6B", "#82AAFF", "#C792EA", "#89DDFF", "#B0BEC5",
+    "#546E7A", "#F07178", "#C3E88D", "#FFCB6B", "#82AAFF", "#C792EA", "#89DDFF", "#FFFFFF",
+]
+
+[palette]
+recessed = "#192227"
+background = "#263238"
+dark_gray = "#314549"
+mid_gray = "#425B67"
+light_gray = "#546E7A" # comments
+foreground = "#B0BEC5"
+
+red = "#F07178"
+green = "#C3E88D"
+yellow = "#FFCB6B"
+blue = "#89DDFF"       # cyan: viis blue is cyan-toned
+purple = "#C792EA"
+orange = "#F78C6C"
+
+light_red = "#FF9CAC"  # pink
+light_blue = "#82AAFF" # blue
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Material Oceanic"

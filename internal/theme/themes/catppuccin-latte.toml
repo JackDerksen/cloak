@@ -1,0 +1,35 @@
+# Catppuccin Latte (https://catppuccin.com/palette)
+name = "Catppuccin Latte"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#5C5F77", "#D20F39", "#40A02B", "#DF8E1D", "#1E66F5", "#EA76CB", "#179299", "#ACB0BE",
+    "#6C6F85", "#D20F39", "#40A02B", "#DF8E1D", "#1E66F5", "#EA76CB", "#179299", "#BCC0CC",
+]
+
+[palette]
+recessed = "#E6E9EF"     # mantle
+background = "#EFF1F5"   # base
+dark_gray = "#CCD0DA"    # surface0
+mid_gray = "#BCC0CC"     # surface1
+light_gray = "#9CA0B0"   # overlay0
+foreground = "#4C4F69"   # text
+
+red = "#D20F39"
+green = "#40A02B"
+yellow = "#DF8E1D"
+blue = "#04A5E5"         # sky: viis blue is cyan-toned
+purple = "#7287FD"       # lavender
+orange = "#FE640B"       # peach
+
+light_red = "#E64553"    # maroon
+light_blue = "#179299"   # teal
+light_purple = "#8839EF" # mauve
+light_orange = "#DC8A78" # rosewater
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Catppuccin Latte"
+gowall = "cat-latte"
+codex = "catppuccin-latte"

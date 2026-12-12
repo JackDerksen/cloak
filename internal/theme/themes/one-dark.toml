@@ -1,0 +1,34 @@
+# One Dark (https://github.com/atom/atom/tree/master/packages/one-dark-syntax)
+name = "One Dark"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#282C34", "#E06C75", "#98C379", "#E5C07B", "#61AFEF", "#C678DD", "#56B6C2", "#ABB2BF",
+    "#5C6370", "#E06C75", "#98C379", "#E5C07B", "#61AFEF", "#C678DD", "#56B6C2", "#FFFFFF",
+]
+
+[palette]
+recessed = "#21252B"   # panels
+background = "#282C34"
+surface = "#2C313A"    # cursor line
+dark_gray = "#3E4451"  # selection
+mid_gray = "#4B5263"   # gutter
+light_gray = "#5C6370" # comment
+foreground = "#ABB2BF"
+
+red = "#E06C75"
+green = "#98C379"
+yellow = "#E5C07B"
+blue = "#56B6C2"       # cyan
+purple = "#C678DD"
+orange = "#D19A66"
+
+light_blue = "#61AFEF" # blue
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "One Dark"
+zed = "One Dark"
+btop = "onedark"
+gowall = "onedark"

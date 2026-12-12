@@ -1,0 +1,25 @@
+# viis. Carbon's own theme.
+
+background = "#1A191C"
+foreground = "#E2E2E3"
+cursor-color = "#E2E2E3"
+cursor-text = "#1A191C"
+selection-background = "#2D2B30"
+selection-foreground = "#E2E2E3"
+palette = [
+    "#2D2B30", "#FC808F", "#BCF092", "#FFDA84", "#9BE3ED", "#B4BEFE", "#FFAC72", "#E2E2E3",
+    "#353339", "#FF9DB1", "#CFEEC2", "#FFE9A2", "#BBE8EE", "#D6D9FC", "#FFC79E", "#EEEEEF",
+]
+search-background = "#68656F"
+search-foreground = "#E2E2E3"
+search-selected-background = "#B4BEFE"
+search-selected-foreground = "#1A191C"
+
+ui-separator = "#413E46"
+ui-secondary = "#AAA8AF"
+ui-heading = "#E2E2E3"
+ui-outline = "#6E6A74"
+ui-accent = "#B4BEFE"
+ui-accent-2 = "#9BE3ED"
+ui-error = "#FC808F"
+ui-warning = "#FFAC72"

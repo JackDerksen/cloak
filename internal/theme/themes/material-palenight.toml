@@ -1,0 +1,32 @@
+# Material Palenight (https://github.com/marko-cerovac/material.nvim)
+name = "Material Palenight"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#444267", "#F07178", "#C3E88D", "#FFCB6B", "#82AAFF", "#C792EA", "#89DDFF", "#A6ACCD",
+    "#676E95", "#F07178", "#C3E88D", "#FFCB6B", "#82AAFF", "#C792EA", "#89DDFF", "#FFFFFF",
+]
+
+[palette]
+recessed = "#1B1E2B"
+background = "#292D3E"
+dark_gray = "#3A3F58"
+mid_gray = "#444267"
+light_gray = "#676E95" # comments
+foreground = "#A6ACCD"
+
+red = "#F07178"
+green = "#C3E88D"
+yellow = "#FFCB6B"
+blue = "#89DDFF"       # cyan: viis blue is cyan-toned
+purple = "#C792EA"
+orange = "#F78C6C"
+
+light_red = "#FF9CAC"  # pink
+light_blue = "#82AAFF" # blue
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Material Palenight"
+gowall = "palenight"

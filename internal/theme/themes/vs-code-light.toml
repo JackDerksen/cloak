@@ -1,0 +1,30 @@
+# VS Code Light (https://github.com/microsoft/vscode)
+name = "VS Code Light"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#000000", "#CD3131", "#107C10", "#949800", "#0451A5", "#BC05BC", "#0598BC", "#555555",
+    "#666666", "#F14C4C", "#14CE14", "#B5BA00", "#3B8EEA", "#D670D6", "#29B8DB", "#A5A5A5",
+]
+
+[palette]
+recessed = "#FAFAFD"   # side bar, panel
+background = "#FFFFFF" # editor
+dark_gray = "#F0F1F2"  # borders
+mid_gray = "#E2E2E5"   # widget borders
+light_gray = "#6E7781" # comments
+foreground = "#202020" # editor
+
+red = "#CF222E"        # keywords
+green = "#116329"      # tags
+yellow = "#9A6700"     # Primer yellow
+blue = "#0550AE"       # constants
+purple = "#8250DF"     # functions
+orange = "#953800"     # variables
+
+light_blue = "#0A3069" # strings
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "VS Code Light"

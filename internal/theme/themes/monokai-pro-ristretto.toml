@@ -1,0 +1,28 @@
+# Monokai Pro Ristretto (https://monokai.pro)
+name = "Monokai Pro Ristretto"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#403838", "#FD6883", "#ADDA78", "#F9CC6C", "#F38D70", "#A8A9EB", "#85DACC", "#FFF1F3",
+    "#72696A", "#FD6883", "#ADDA78", "#F9CC6C", "#F38D70", "#A8A9EB", "#85DACC", "#FFF1F3",
+]
+
+[palette]
+recessed = "#211C1C"   # dark1
+background = "#2C2525"
+dark_gray = "#403838"  # dimmed5
+mid_gray = "#5B5353"   # dimmed4
+light_gray = "#72696A" # dimmed3, comments
+foreground = "#FFF1F3" # text
+
+red = "#FD6883"
+green = "#ADDA78"
+yellow = "#F9CC6C"
+blue = "#85DACC"       # Monokai has no blue: its cyan
+purple = "#A8A9EB"
+orange = "#F38D70"
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Monokai Pro Ristretto"

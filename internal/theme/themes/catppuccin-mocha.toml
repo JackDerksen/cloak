@@ -1,0 +1,34 @@
+# Catppuccin Mocha (https://catppuccin.com/palette)
+name = "Catppuccin Mocha"
+appearance = "dark"
+
+ansi = [
+    "#45475A", "#F38BA8", "#A6E3A1", "#F9E2AF", "#89B4FA", "#F5C2E7", "#94E2D5", "#BAC2DE",
+    "#585B70", "#F38BA8", "#A6E3A1", "#F9E2AF", "#89B4FA", "#F5C2E7", "#94E2D5", "#A6ADC8",
+]
+
+[palette]
+recessed = "#181825"   # mantle
+background = "#1E1E2E" # base
+dark_gray = "#313244"  # surface0
+mid_gray = "#45475A"   # surface1
+light_gray = "#6C7086" # overlay0
+foreground = "#CDD6F4" # text
+
+red = "#F38BA8"
+green = "#A6E3A1"
+yellow = "#F9E2AF"
+blue = "#89DCEB"       # sky: viis blue is cyan-toned
+purple = "#B4BEFE"     # lavender
+orange = "#FAB387"     # peach
+
+light_red = "#EBA0AC"    # maroon
+light_blue = "#94E2D5"   # teal
+light_purple = "#CBA6F7" # mauve
+light_orange = "#F5E0DC" # rosewater
+
+# Carbon and gowall ship their own ports of this theme.
+[native]
+carbon = "Catppuccin Mocha"
+gowall = "catppuccin"
+codex = "catppuccin-mocha"

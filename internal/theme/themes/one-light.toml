@@ -1,0 +1,32 @@
+# One Light (https://github.com/atom/atom/tree/master/packages/one-light-syntax)
+name = "One Light"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#383A42", "#E45649", "#50A14F", "#C18401", "#4078F2", "#A626A4", "#0184BC", "#A0A1A7",
+    "#696C77", "#E45649", "#50A14F", "#C18401", "#4078F2", "#A626A4", "#0184BC", "#FAFAFA",
+]
+
+[palette]
+recessed = "#EAEAEB"   # panels
+background = "#FAFAFA"
+surface = "#F0F0F1"    # cursor line
+dark_gray = "#E5E5E6"  # selection
+mid_gray = "#D3D3D4"   # indent guide
+light_gray = "#A0A1A7" # comment
+foreground = "#383A42"
+
+red = "#E45649"
+green = "#50A14F"
+yellow = "#C18401"
+blue = "#0184BC"       # cyan
+purple = "#A626A4"
+orange = "#986801"
+
+light_blue = "#4078F2" # blue
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "One Light"
+zed = "One Light"

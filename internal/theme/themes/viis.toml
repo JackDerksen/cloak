@@ -1,0 +1,44 @@
+# viis: monochrome first, with sparse purple, blue, red and orange.
+# Every tool already ships viis as its default, so cloak selects those
+# directly (see [native]) instead of generating a copy.
+name = "viis"
+appearance = "dark"
+
+ansi = [
+    "#2D2B30", "#FC808F", "#BCF092", "#FFDA84", "#9BE3ED", "#B4BEFE", "#FFAC72", "#E2E2E3",
+    "#353339", "#FF9DB1", "#CFEEC2", "#FFE9A2", "#BBE8EE", "#D6D9FC", "#FFC79E", "#EEEEEF",
+]
+
+[palette]
+recessed = "#18171A"
+background = "#1A191C"
+surface = "#222125"
+selection = "#222024"
+context = "#2D2C2F"
+dark_gray = "#333137"
+mid_gray = "#413E46"
+light_gray = "#68656F"
+foreground = "#E2E2E3"
+
+red = "#FC808F"
+green = "#BCF092"
+yellow = "#FFDA84"
+blue = "#9BE3ED"
+purple = "#B4BEFE"
+orange = "#FFAC72"
+
+light_red = "#FF9DB1"
+light_green = "#CFEEC2"
+light_yellow = "#FFE9A2"
+light_blue = "#BBE8EE"
+light_purple = "#D6D9FC"
+light_orange = "#FFC79E"
+
+[native]
+redox = "default"
+lx = "builtin"
+carbon = "viis"
+zed = "viis"
+ghostty = "viis"
+btop = "viis"
+gowall = "viis"

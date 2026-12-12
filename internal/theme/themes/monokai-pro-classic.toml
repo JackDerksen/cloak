@@ -1,0 +1,28 @@
+# Monokai Pro Classic (https://monokai.pro)
+name = "Monokai Pro Classic"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#3B3C35", "#F92672", "#A6E22E", "#E6DB74", "#FD971F", "#AE81FF", "#66D9EF", "#FDFFF1",
+    "#6E7066", "#F92672", "#A6E22E", "#E6DB74", "#FD971F", "#AE81FF", "#66D9EF", "#FDFFF1",
+]
+
+[palette]
+recessed = "#1D1E19"   # dark1
+background = "#272822"
+dark_gray = "#3B3C35"  # dimmed5
+mid_gray = "#57584F"   # dimmed4
+light_gray = "#6E7066" # dimmed3, comments
+foreground = "#FDFFF1" # text
+
+red = "#F92672"
+green = "#A6E22E"
+yellow = "#E6DB74"
+blue = "#66D9EF"       # Monokai has no blue: its cyan
+purple = "#AE81FF"
+orange = "#FD971F"
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Monokai Pro Classic"

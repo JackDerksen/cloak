@@ -1,0 +1,27 @@
+# Rosé Pine Dawn (https://rosepinetheme.com/palette)
+name = "Rosé Pine Dawn"
+appearance = "light"
+
+ansi = [
+    "#F2E9E1", "#B4637A", "#286983", "#EA9D34", "#56949F", "#907AA9", "#D7827E", "#575279",
+    "#9893A5", "#B4637A", "#286983", "#EA9D34", "#56949F", "#907AA9", "#D7827E", "#575279",
+]
+
+[palette]
+recessed = "#FFFAF3"   # surface
+background = "#FAF4ED" # base
+dark_gray = "#DFDAD9"  # highlight med
+mid_gray = "#CECACD"   # highlight high
+light_gray = "#9893A5" # muted
+foreground = "#575279" # text
+
+red = "#B4637A"        # love
+green = "#286983"      # pine (Rosé Pine has no green)
+yellow = "#EA9D34"     # gold
+blue = "#56949F"       # foam
+purple = "#907AA9"     # iris
+orange = "#D7827E"     # rose
+
+# Carbon ships its own port of this theme.
+[native]
+carbon = "Rose Pine Dawn"

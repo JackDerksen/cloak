@@ -1,0 +1,32 @@
+# GitHub Light (https://primer.style/foundations/color)
+name = "GitHub Light"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#24292F", "#CF222E", "#116329", "#4D2D00", "#0969DA", "#8250DF", "#1B7C83", "#6E7781",
+    "#57606A", "#A40E26", "#1A7F37", "#633C01", "#218BFF", "#A475F9", "#3192AA", "#8C959F",
+]
+
+[palette]
+recessed = "#F6F8FA"     # canvas subtle
+background = "#FFFFFF"   # canvas default
+dark_gray = "#EAEEF2"    # neutral muted
+mid_gray = "#D0D7DE"     # border default
+light_gray = "#6E7781"   # fg subtle
+foreground = "#1F2328"   # fg default
+
+red = "#CF222E"
+green = "#116329"
+yellow = "#9A6700"
+blue = "#0969DA"
+purple = "#8250DF"
+orange = "#BC4C00"
+
+light_blue = "#0550AE"
+light_orange = "#953800"
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "GitHub Light"
+gowall = "github-light"

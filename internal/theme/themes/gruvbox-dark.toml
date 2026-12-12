@@ -1,0 +1,31 @@
+# Gruvbox dark, medium contrast (https://github.com/morhetz/gruvbox)
+name = "Gruvbox Dark"
+appearance = "dark"
+
+ansi = [
+    "#282828", "#CC241D", "#98971A", "#D79921", "#458588", "#B16286", "#689D6A", "#A89984",
+    "#928374", "#FB4934", "#B8BB26", "#FABD2F", "#83A598", "#D3869B", "#8EC07C", "#EBDBB2",
+]
+
+[palette]
+recessed = "#1D2021"   # bg0_h
+background = "#282828" # bg0
+dark_gray = "#3C3836"  # bg1
+mid_gray = "#504945"   # bg2
+light_gray = "#928374" # gray
+foreground = "#EBDBB2" # fg1
+
+red = "#FB4934"
+green = "#B8BB26"
+yellow = "#FABD2F"
+blue = "#83A598"
+purple = "#D3869B"
+orange = "#FE8019"
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Gruvbox Dark"
+zed = "Gruvbox Dark"
+btop = "gruvbox_dark"
+gowall = "gruvbox"
+codex = "gruvbox-dark"

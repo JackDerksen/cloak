@@ -1,0 +1,31 @@
+# Material Darker (https://github.com/marko-cerovac/material.nvim)
+name = "Material Darker"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#424242", "#F07178", "#C3E88D", "#FFCB6B", "#82AAFF", "#C792EA", "#89DDFF", "#B0BEC5",
+    "#616161", "#F07178", "#C3E88D", "#FFCB6B", "#82AAFF", "#C792EA", "#89DDFF", "#FFFFFF",
+]
+
+[palette]
+recessed = "#1A1A1A"
+background = "#212121"
+dark_gray = "#323232"
+mid_gray = "#424242"
+light_gray = "#616161" # comments
+foreground = "#B0BEC5"
+
+red = "#F07178"
+green = "#C3E88D"
+yellow = "#FFCB6B"
+blue = "#89DDFF"       # cyan: viis blue is cyan-toned
+purple = "#C792EA"
+orange = "#F78C6C"
+
+light_red = "#FF9CAC"  # pink
+light_blue = "#82AAFF" # blue
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Material Darker"

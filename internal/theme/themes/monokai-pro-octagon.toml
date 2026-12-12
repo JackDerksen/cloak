@@ -1,0 +1,28 @@
+# Monokai Pro Octagon (https://monokai.pro)
+name = "Monokai Pro Octagon"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#3A3D4B", "#FF657A", "#BAD761", "#FFD76D", "#FF9B5E", "#C39AC9", "#9CD1BB", "#EAF2F1",
+    "#696D77", "#FF657A", "#BAD761", "#FFD76D", "#FF9B5E", "#C39AC9", "#9CD1BB", "#EAF2F1",
+]
+
+[palette]
+recessed = "#1E1F2B"   # dark1
+background = "#282A3A"
+dark_gray = "#3A3D4B"  # dimmed5
+mid_gray = "#535763"   # dimmed4
+light_gray = "#696D77" # dimmed3, comments
+foreground = "#EAF2F1" # text
+
+red = "#FF657A"
+green = "#BAD761"
+yellow = "#FFD76D"
+blue = "#9CD1BB"       # Monokai has no blue: its cyan
+purple = "#C39AC9"
+orange = "#FF9B5E"
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Monokai Pro Octagon"

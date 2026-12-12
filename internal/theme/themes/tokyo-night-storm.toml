@@ -1,0 +1,33 @@
+# Tokyo Night Storm (https://github.com/folke/tokyonight.nvim)
+name = "Tokyo Night Storm"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#1D202F", "#F7768E", "#9ECE6A", "#E0AF68", "#7AA2F7", "#BB9AF7", "#7DCFFF", "#A9B1D6",
+    "#414868", "#F7768E", "#9ECE6A", "#E0AF68", "#7AA2F7", "#BB9AF7", "#7DCFFF", "#C0CAF5",
+]
+
+[palette]
+recessed = "#1F2335"     # bg_dark
+background = "#24283B"   # bg
+dark_gray = "#292E42"    # bg_highlight
+mid_gray = "#3B4261"     # fg_gutter
+light_gray = "#565F89"   # comment
+foreground = "#C0CAF5"   # fg
+
+red = "#F7768E"
+green = "#9ECE6A"
+yellow = "#E0AF68"
+blue = "#7DCFFF"         # cyan
+purple = "#BB9AF7"       # magenta
+orange = "#FF9E64"
+
+light_blue = "#B4F9F8"   # blue6
+light_purple = "#C0CAF5" # fg
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Tokyo Night Storm"
+btop = "tokyo-storm"
+gowall = "tokyo-storm"

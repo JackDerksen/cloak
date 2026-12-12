@@ -1,0 +1,31 @@
+# Material Deep Ocean (https://github.com/marko-cerovac/material.nvim)
+name = "Material Deep Ocean"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#3B3F51", "#F07178", "#C3E88D", "#FFCB6B", "#82AAFF", "#C792EA", "#89DDFF", "#A6ACCD",
+    "#717CB4", "#F07178", "#C3E88D", "#FFCB6B", "#82AAFF", "#C792EA", "#89DDFF", "#FFFFFF",
+]
+
+[palette]
+recessed = "#090B10"
+background = "#0F111A"
+dark_gray = "#1F2233"
+mid_gray = "#3B3F51"
+light_gray = "#717CB4" # comments
+foreground = "#A6ACCD"
+
+red = "#F07178"
+green = "#C3E88D"
+yellow = "#FFCB6B"
+blue = "#89DDFF"       # cyan: viis blue is cyan-toned
+purple = "#C792EA"
+orange = "#F78C6C"
+
+light_red = "#FF9CAC"  # pink
+light_blue = "#82AAFF" # blue
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Material Deep Ocean"

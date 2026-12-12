@@ -1,0 +1,28 @@
+# Tokyo Night Day (https://github.com/folke/tokyonight.nvim)
+name = "Tokyo Night Day"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#E9E9ED", "#F52A65", "#587539", "#8C6C3E", "#2E7DE9", "#9854F1", "#007197", "#6172B0",
+    "#A1A6C5", "#F52A65", "#587539", "#8C6C3E", "#2E7DE9", "#9854F1", "#007197", "#3760BF",
+]
+
+[palette]
+recessed = "#D0D5E3"   # bg_dark
+background = "#E1E2E7" # bg
+dark_gray = "#C4C8DA"  # bg_highlight
+mid_gray = "#A8AECB"   # fg_gutter
+light_gray = "#848CB5" # comment
+foreground = "#3760BF" # fg
+
+red = "#F52A65"
+green = "#587539"
+yellow = "#8C6C3E"
+blue = "#007197"       # cyan
+purple = "#9854F1"     # magenta
+orange = "#B15C00"
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Tokyo Night Day"

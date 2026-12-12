@@ -1,0 +1,28 @@
+# Monokai Pro Spectrum (https://monokai.pro)
+name = "Monokai Pro Spectrum"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#363537", "#FC618D", "#7BD88F", "#FCE566", "#FD9353", "#948AE3", "#5AD4E6", "#F7F1FF",
+    "#69676C", "#FC618D", "#7BD88F", "#FCE566", "#FD9353", "#948AE3", "#5AD4E6", "#F7F1FF",
+]
+
+[palette]
+recessed = "#191919"   # dark1
+background = "#222222"
+dark_gray = "#363537"  # dimmed5
+mid_gray = "#525053"   # dimmed4
+light_gray = "#69676C" # dimmed3, comments
+foreground = "#F7F1FF" # text
+
+red = "#FC618D"
+green = "#7BD88F"
+yellow = "#FCE566"
+blue = "#5AD4E6"       # Monokai has no blue: its cyan
+purple = "#948AE3"
+orange = "#FD9353"
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Monokai Pro Spectrum"

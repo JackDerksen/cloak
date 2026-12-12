@@ -1,0 +1,31 @@
+# Kanagawa Dragon (https://github.com/rebelot/kanagawa.nvim)
+name = "Kanagawa Dragon"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#0D0C0C", "#C4746E", "#8A9A7B", "#C4B28A", "#8BA4B0", "#A292A3", "#8EA4A2", "#C8C093",
+    "#A6A69C", "#E46876", "#87A987", "#E6C384", "#7FB4CA", "#938AA9", "#7AA89F", "#C5C9C5",
+]
+
+[palette]
+recessed = "#12120F"   # dragonBlack1
+background = "#181616" # dragonBlack3
+dark_gray = "#282727"  # dragonBlack4
+mid_gray = "#393836"   # dragonBlack5
+light_gray = "#737C73" # dragonAsh, comments
+foreground = "#C5C9C5" # dragonWhite
+
+red = "#C4746E"        # dragonRed
+green = "#87A987"      # dragonGreen
+yellow = "#C4B28A"     # dragonYellow
+blue = "#8BA4B0"       # dragonBlue2
+purple = "#A292A3"     # dragonPink
+orange = "#B6927B"     # dragonOrange
+
+light_blue = "#8EA4A2" # dragonAqua
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Kanagawa Dragon"
+btop = "kanagawa-dragon"

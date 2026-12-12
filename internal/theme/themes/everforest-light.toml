@@ -1,0 +1,32 @@
+# Everforest Light (https://github.com/sainnhe/everforest/blob/master/palette.md)
+name = "Everforest Light"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#5C6A72", "#F85552", "#8DA101", "#DFA000", "#3A94C5", "#DF69BA", "#35A77C", "#DFDDC8",
+    "#939F91", "#F85552", "#8DA101", "#DFA000", "#3A94C5", "#DF69BA", "#35A77C", "#F4F0D9",
+]
+
+[palette]
+recessed = "#EFEBD4"   # bg_dim
+background = "#FDF6E3" # bg0
+surface = "#F4F0D9"    # bg1
+dark_gray = "#E6E2CC"  # bg3
+mid_gray = "#E0DCC7"   # bg4
+light_gray = "#939F91" # grey1
+foreground = "#5C6A72" # fg
+
+red = "#F85552"
+green = "#8DA101"
+yellow = "#DFA000"
+blue = "#3A94C5"
+purple = "#DF69BA"
+orange = "#F57D26"
+
+light_blue = "#35A77C" # aqua
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Everforest Light"
+btop = "everforest-light-medium"

@@ -1,0 +1,32 @@
+# Tokyo Night Moon (https://github.com/folke/tokyonight.nvim)
+name = "Tokyo Night Moon"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#1B1D2B", "#FF757F", "#C3E88D", "#FFC777", "#82AAFF", "#C099FF", "#86E1FC", "#828BB8",
+    "#444A73", "#FF757F", "#C3E88D", "#FFC777", "#82AAFF", "#C099FF", "#86E1FC", "#C8D3F5",
+]
+
+[palette]
+recessed = "#1E2030"     # bg_dark
+background = "#222436"   # bg
+dark_gray = "#2F334D"    # bg_highlight
+mid_gray = "#3B4261"     # fg_gutter
+light_gray = "#636DA6"   # comment
+foreground = "#C8D3F5"   # fg
+
+red = "#FF757F"
+green = "#C3E88D"
+yellow = "#FFC777"
+blue = "#86E1FC"         # cyan
+purple = "#C099FF"       # magenta
+orange = "#FF966C"
+
+light_blue = "#B4F9F8"   # blue6
+light_purple = "#C8D3F5" # fg
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Tokyo Night Moon"
+gowall = "tokyo-moon"

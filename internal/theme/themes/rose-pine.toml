@@ -1,0 +1,29 @@
+# Rosé Pine (https://rosepinetheme.com/palette)
+name = "Rosé Pine"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#26233A", "#EB6F92", "#31748F", "#F6C177", "#9CCFD8", "#C4A7E7", "#EBBCBA", "#E0DEF4",
+    "#6E6A86", "#EB6F92", "#31748F", "#F6C177", "#9CCFD8", "#C4A7E7", "#EBBCBA", "#E0DEF4",
+]
+
+[palette]
+background = "#191724" # base
+surface = "#1F1D2E"    # surface
+dark_gray = "#26233A"  # overlay
+mid_gray = "#403D52"   # highlight med
+light_gray = "#6E6A86" # muted
+foreground = "#E0DEF4" # text
+
+red = "#EB6F92"        # love
+green = "#31748F"      # pine (Rosé Pine has no green)
+yellow = "#F6C177"     # gold
+blue = "#9CCFD8"       # foam
+purple = "#C4A7E7"     # iris
+orange = "#EBBCBA"     # rose
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Rose Pine"
+gowall = "rose-pine"

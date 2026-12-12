@@ -1,0 +1,35 @@
+# Catppuccin Frappé (https://github.com/catppuccin/catppuccin)
+name = "Catppuccin Frappé"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#51576D", "#E78284", "#A6D189", "#E5C890", "#8CAAEE", "#F4B8E4", "#81C8BE", "#B5BFE2",
+    "#626880", "#E78284", "#A6D189", "#E5C890", "#8CAAEE", "#F4B8E4", "#81C8BE", "#A5ADCE",
+]
+
+[palette]
+recessed = "#292C3C"     # mantle
+background = "#303446"   # base
+dark_gray = "#414559"    # surface0
+mid_gray = "#51576D"     # surface1
+light_gray = "#737994"   # overlay0
+foreground = "#C6D0F5"   # text
+
+red = "#E78284"
+green = "#A6D189"
+yellow = "#E5C890"
+blue = "#99D1DB"         # sky: viis blue is cyan-toned
+purple = "#BABBF1"       # lavender
+orange = "#EF9F76"       # peach
+
+light_red = "#EA999C"    # maroon
+light_blue = "#81C8BE"   # teal
+light_purple = "#CA9EE6" # mauve
+light_orange = "#F2D5CF" # rosewater
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Catppuccin Frappe"
+gowall = "cat-frappe"
+codex = "catppuccin-frappe"

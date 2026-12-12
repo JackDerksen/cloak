@@ -1,0 +1,32 @@
+# Nord (https://www.nordtheme.com/docs/colors-and-palettes)
+name = "Nord"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#3B4252", "#BF616A", "#A3BE8C", "#EBCB8B", "#81A1C1", "#B48EAD", "#88C0D0", "#E5E9F0",
+    "#4C566A", "#BF616A", "#A3BE8C", "#EBCB8B", "#81A1C1", "#B48EAD", "#8FBCBB", "#ECEFF4",
+]
+
+[palette]
+background = "#2E3440"   # nord0
+dark_gray = "#3B4252"    # nord1
+mid_gray = "#434C5E"     # nord2
+light_gray = "#616E88"   # nord3, brightened as Nord ports do for comments
+foreground = "#D8DEE9"   # nord4
+
+red = "#BF616A"          # nord11
+green = "#A3BE8C"        # nord14
+yellow = "#EBCB8B"       # nord13
+blue = "#88C0D0"         # nord8
+purple = "#B48EAD"       # nord15
+orange = "#D08770"       # nord12
+
+light_blue = "#8FBCBB"   # nord7
+light_purple = "#81A1C1" # nord9
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Nord"
+btop = "nord"
+gowall = "nord"

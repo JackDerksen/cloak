@@ -1,0 +1,31 @@
+# VS Code Dark (https://github.com/microsoft/vscode)
+name = "VS Code Dark"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#000000", "#CD3131", "#0DBC79", "#E5E510", "#2472C8", "#BC3FBC", "#11A8CD", "#E5E5E5",
+    "#666666", "#F14C4C", "#23D18B", "#F5F543", "#3B8EEA", "#D670D6", "#29B8DB", "#E5E5E5",
+]
+
+[palette]
+background = "#121314" # editor
+surface = "#191A1B"    # side bar, panel
+dark_gray = "#242526"  # current line
+mid_gray = "#2A2B2C"   # borders
+light_gray = "#858889" # line numbers
+foreground = "#BBBEBF" # editor
+
+red = "#FF7B72"        # keywords
+green = "#7EE787"      # tags
+yellow = "#E3B341"     # Primer yellow
+blue = "#79C0FF"       # constants
+purple = "#D2A8FF"     # functions
+orange = "#FFA657"     # variables
+
+light_red = "#FFA198"
+light_blue = "#A5D6FF" # strings
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "VS Code Dark"

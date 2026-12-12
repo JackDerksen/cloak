@@ -1,0 +1,34 @@
+# Catppuccin Macchiato (https://github.com/catppuccin/catppuccin)
+name = "Catppuccin Macchiato"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#494D64", "#ED8796", "#A6DA95", "#EED49F", "#8AADF4", "#F5BDE6", "#8BD5CA", "#B8C0E0",
+    "#5B6078", "#ED8796", "#A6DA95", "#EED49F", "#8AADF4", "#F5BDE6", "#8BD5CA", "#A5ADCB",
+]
+
+[palette]
+recessed = "#1E2030"     # mantle
+background = "#24273A"   # base
+dark_gray = "#363A4F"    # surface0
+mid_gray = "#494D64"     # surface1
+light_gray = "#6E738D"   # overlay0
+foreground = "#CAD3F5"   # text
+
+red = "#ED8796"
+green = "#A6DA95"
+yellow = "#EED49F"
+blue = "#91D7E3"         # sky: viis blue is cyan-toned
+purple = "#B7BDF8"       # lavender
+orange = "#F5A97F"       # peach
+
+light_red = "#EE99A0"    # maroon
+light_blue = "#8BD5CA"   # teal
+light_purple = "#C6A0F6" # mauve
+light_orange = "#F4DBD6" # rosewater
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Catppuccin Macchiato"
+codex = "catppuccin-macchiato"

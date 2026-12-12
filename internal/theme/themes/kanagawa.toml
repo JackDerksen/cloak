@@ -1,0 +1,34 @@
+# Kanagawa (https://github.com/rebelot/kanagawa.nvim)
+name = "Kanagawa"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#16161D", "#C34043", "#76946A", "#C0A36E", "#7E9CD8", "#957FB8", "#6A9589", "#C8C093",
+    "#727169", "#E82424", "#98BB6C", "#E6C384", "#7FB4CA", "#938AA9", "#7AA89F", "#DCD7BA",
+]
+
+[palette]
+recessed = "#16161D"     # sumiInk0
+background = "#1F1F28"   # sumiInk3
+dark_gray = "#2A2A37"    # sumiInk4
+mid_gray = "#363646"     # sumiInk5
+light_gray = "#727169"   # fujiGray
+foreground = "#DCD7BA"   # fujiWhite
+
+red = "#E46876"          # waveRed
+green = "#98BB6C"        # springGreen
+yellow = "#E6C384"       # carpYellow
+blue = "#7FB4CA"         # springBlue
+purple = "#957FB8"       # oniViolet
+orange = "#FFA066"       # surimiOrange
+
+light_red = "#D27E99"    # sakuraPink
+light_blue = "#7AA89F"   # waveAqua2
+light_purple = "#9CABCA" # springViolet2
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Kanagawa"
+btop = "kanagawa-wave"
+gowall = "kanagawa"

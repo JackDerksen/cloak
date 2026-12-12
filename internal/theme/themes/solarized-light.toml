@@ -1,0 +1,33 @@
+# Solarized Light (https://ethanschoonover.com/solarized/)
+name = "Solarized Light"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#073642", "#DC322F", "#859900", "#B58900", "#268BD2", "#D33682", "#2AA198", "#EEE8D5",
+    "#002B36", "#CB4B16", "#586E75", "#657B83", "#839496", "#6C71C4", "#93A1A1", "#FDF6E3",
+]
+
+[palette]
+background = "#FDF6E3" # base3
+dark_gray = "#EEE8D5"  # base2
+mid_gray = "#D7D6C8"   # between base2 and base1
+light_gray = "#93A1A1" # base1
+foreground = "#657B83" # base00
+
+red = "#DC322F"
+green = "#859900"
+yellow = "#B58900"
+blue = "#2AA198"       # cyan
+purple = "#6C71C4"     # violet
+orange = "#CB4B16"
+
+light_red = "#D33682"  # magenta
+light_blue = "#268BD2" # blue
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Solarized Light"
+btop = "solarized_light"
+gowall = "solarized"
+codex = "solarized-light"

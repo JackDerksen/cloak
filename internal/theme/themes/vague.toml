@@ -1,0 +1,32 @@
+# Vague (https://github.com/vague2k/vague.nvim)
+name = "Vague"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#252530", "#D8647E", "#7FA563", "#F3BE7C", "#6E94B2", "#BB9DBD", "#AEAED1", "#CDCDCD",
+    "#606079", "#E08398", "#99B782", "#F5CB96", "#8BA9C1", "#C9B1CA", "#BEBEDA", "#D7D7D7",
+]
+
+[palette]
+background = "#141415"   # bg
+surface = "#1C1C24"      # inactiveBg
+dark_gray = "#252530"    # line
+mid_gray = "#333738"     # visual
+light_gray = "#606079"   # comment
+foreground = "#CDCDCD"   # fg
+
+red = "#D8647E"          # error
+green = "#7FA563"        # plus
+yellow = "#F3BE7C"       # warning
+blue = "#7E98E8"         # hint
+purple = "#BB9DBD"       # parameter
+orange = "#E0A363"       # number
+
+light_red = "#C48282"    # func
+light_blue = "#B4D4CF"   # builtin
+light_orange = "#E8B589" # string
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Vague"

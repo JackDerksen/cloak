@@ -1,0 +1,32 @@
+# Kanagawa Lotus (https://github.com/rebelot/kanagawa.nvim)
+name = "Kanagawa Lotus"
+appearance = "light"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#1F1F28", "#C84053", "#6F894E", "#77713F", "#4D699B", "#B35B79", "#597B75", "#545464",
+    "#8A8980", "#D7474B", "#6E915F", "#836F4A", "#6693BF", "#624C83", "#5E857A", "#43436C",
+]
+
+[palette]
+recessed = "#E5DDB0"   # lotusWhite2
+background = "#F2ECBC" # lotusWhite3
+dark_gray = "#DCD5AC"  # lotusWhite1
+mid_gray = "#D5CEA3"   # lotusWhite0
+light_gray = "#8A8980" # lotusGray3, comments
+foreground = "#545464" # lotusInk1
+
+red = "#C84053"        # lotusRed
+green = "#6F894E"      # lotusGreen
+yellow = "#77713F"     # lotusYellow
+blue = "#4D699B"       # lotusBlue4
+purple = "#624C83"     # lotusViolet4
+orange = "#CC6D00"     # lotusOrange
+
+light_red = "#B35B79"  # lotusPink
+light_blue = "#597B75" # lotusAqua
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Kanagawa Lotus"
+btop = "kanagawa-lotus"

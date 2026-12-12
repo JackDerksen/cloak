@@ -1,0 +1,33 @@
+# Everforest Dark (https://github.com/sainnhe/everforest/blob/master/palette.md)
+name = "Everforest Dark"
+appearance = "dark"
+
+# The 16 terminal colours, as Carbon ships them.
+ansi = [
+    "#475258", "#E67E80", "#A7C080", "#DBBC7F", "#7FBBB3", "#D699B6", "#83C092", "#D3C6AA",
+    "#859289", "#E67E80", "#A7C080", "#DBBC7F", "#7FBBB3", "#D699B6", "#83C092", "#D3C6AA",
+]
+
+[palette]
+recessed = "#232A2E"   # bg_dim
+background = "#2D353B" # bg0
+surface = "#343F44"    # bg1
+dark_gray = "#3D484D"  # bg2
+mid_gray = "#475258"   # bg3
+light_gray = "#859289" # grey1
+foreground = "#D3C6AA" # fg
+
+red = "#E67E80"
+green = "#A7C080"
+yellow = "#DBBC7F"
+blue = "#7FBBB3"
+purple = "#D699B6"
+orange = "#E69875"
+
+light_blue = "#83C092" # aqua
+
+# Used instead of generated themes, where the tool already has this one.
+[native]
+carbon = "Everforest Dark"
+btop = "everforest-dark-medium"
+gowall = "everforest"
