@@ -8,6 +8,8 @@ Codex and Obsidian), on macOS, and it treats my own hand-tuned viis theme in eac
 them as the template for every other theme. Feel free to use it or borrow ideas, but
 expect it to assume things about your machine.
 
+<img width="3024" height="1898" alt="CleanShot 2026-12-12 at 7 44 46 PM@2x" src="https://github.com/user-attachments/assets/2bdbbcee-e826-4fb4-9259-0689a230a6c9" />
+
 ```sh
 cloak                      # picker with a live preview
 cloak apply gruvbox-dark   # apply from the shell
